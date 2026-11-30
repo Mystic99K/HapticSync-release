@@ -1,0 +1,26 @@
+name: HapticApp
+options:
+  bundleIdPrefix: com.example
+targets:
+  HapticApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: HapticApp/Assets.xcassets
+      - path: HapticApp/Sources
+      - path: HapticApp/Resources/Test - Frequency Sweep 1 to 500 Hz.wav
+      - path: HapticApp/Resources/Test - Frequency Sweep 1 to 500 Hz_haptic.ahap
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.HapticApp.Lab
+    info:
+      path: HapticApp/Info.plist
+      properties:
+        CFBundleDisplayName: Haptic Lab
+        NSMotionUsageDescription: Measure phone acceleration during optional haptic calibration.
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UIBackgroundModes:
+          - audio
